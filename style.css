@@ -1,0 +1,53 @@
+body {
+    background-color:white;
+    font-family: arial;
+}
+
+.l {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    border: 2px solid;
+    border-radius: 10px;
+    background-color: rgb(0, 255, 64);
+    box-shadow: 0 0 10px gray;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border: 1px solid;
+    border-radius: 5px;
+}
+.j{
+   width: 100px;
+    margin: 100px auto;
+    padding: 20px;
+    border: 2px solid;
+    border-radius: 10px;
+    background-color: blue;
+    box-shadow: 0 0 10px gray;
+
+}
+
+input[type="button"] {
+    width: 30%;
+    padding: 8px;
+    margin: 5px 1%;
+    border: none;
+    border-radius: 5px;
+    background-color: black;
+    color: blue;
+    cursor: pointer;
+}
+
+
+input[type="button"]:hover {
+    background-color:white;
+}
